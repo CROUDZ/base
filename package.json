@@ -5,12 +5,14 @@
   "scripts": {
     "dev": "next dev",
     "format": "prettier --write .",
+    "f": "npm run format",
     "clean": "rm -rf dist .next node_modules",
     "build": "next build",
     "start": "next start",
     "lint": "next lint"
   },
   "dependencies": {
+    "@tanstack/react-query": "^5.87.1",
     "framer-motion": "^12.20.2",
     "next": "15.3.4",
     "prettier": "^3.6.2",
