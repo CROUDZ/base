@@ -1,3 +1,3 @@
 export default function Home() {
-  return <div>Page d'accueil</div>;
+  return <div className="bg-red-800">Page d'accueil</div>;
 }
